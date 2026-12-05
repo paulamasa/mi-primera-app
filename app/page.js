@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <main className="hero">
       <span className="badge">
-        <span className="dot" /> Disponible para nuevos proyectos
+        <span className="dot" /> Open to remote roles in EMEA
       </span>
       <h1>
         Hola, soy Paula,
